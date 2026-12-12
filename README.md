@@ -3,12 +3,14 @@
 魚眼風の部屋や俯瞰キャラクターの作画補助線を生成するAseprite用Luaスクリプトです。
 
 寸法、カメラ位置、俯角、焦点距離、歪曲の強さ、グリッドなどを指定できます。
+部屋用とキャラクター用の違いは初期設定値です。
 
-## ダウンロード
+## ダウンロード / Download
 
-- [部屋用スクリプト](https://raw.githubusercontent.com/kuginail/aseprite-fisheye-room/main/fisheye_room.lua)
-- [キャラクター用スクリプト](https://raw.githubusercontent.com/kuginail/aseprite-fisheye-room/main/fisheye_character.lua)
-- [キャラクター用スクリプト（英語UI）](https://raw.githubusercontent.com/kuginail/aseprite-fisheye-room/main/fisheye_character_en.lua)
+| 用途 / Purpose | 日本語UI | English UI |
+| --- | --- | --- |
+| 部屋 / Room | [fisheye_room.lua](https://raw.githubusercontent.com/kuginail/aseprite-fisheye-room/main/fisheye_room.lua) | [fisheye_room_en.lua](https://raw.githubusercontent.com/kuginail/aseprite-fisheye-room/main/fisheye_room_en.lua) |
+| キャラクター / Character | [fisheye_character.lua](https://raw.githubusercontent.com/kuginail/aseprite-fisheye-room/main/fisheye_character.lua) | [fisheye_character_en.lua](https://raw.githubusercontent.com/kuginail/aseprite-fisheye-room/main/fisheye_character_en.lua) |
 
 ## 導入方法
 
@@ -29,19 +31,14 @@
 
 ## English
 
-A Lua script for Aseprite that generates drawing guides for fisheye-style rooms and high-angle character illustrations.
+Lua scripts for Aseprite that generate drawing guides for fisheye-style rooms and high-angle character illustrations.
 
 Dimensions, camera position, camera pitch, focal length, distortion, and grids are customizable.
-
-### Download
-
-- [Room Generator (Japanese UI)](https://raw.githubusercontent.com/kuginail/aseprite-fisheye-room/main/fisheye_room.lua)
-- [Character Guide (Japanese UI)](https://raw.githubusercontent.com/kuginail/aseprite-fisheye-room/main/fisheye_character.lua)
-- [Character Guide (English UI)](https://raw.githubusercontent.com/kuginail/aseprite-fisheye-room/main/fisheye_character_en.lua)
+The room and character versions differ in their default settings.
 
 ### Installation
 
-1. Download the Lua file.
+1. Download the Lua file from the table above.
 2. Open `File > Scripts > Open Scripts Folder` in Aseprite.
 3. Place the Lua file in the folder.
 4. Select `File > Scripts > Rescan Scripts Folder`.
