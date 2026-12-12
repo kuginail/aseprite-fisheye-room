@@ -49,7 +49,6 @@ local function draw_line(x1, y1, x2, y2)
 
     -- 極端すぎると怖いので対策
     if step_count > 10000 then
-        app.alert("step_countが大きすぎる")
         return
     end 
 
