@@ -12,6 +12,8 @@
 4. `File > Scripts > Rescan Scripts Folder` を実行します。
 5. Scriptsメニューから実行できます。
 
+[スクリプトをダウンロード](https://raw.githubusercontent.com/kuginail/aseprite-fisheye-room/main/fisheye_room.lua)
+
 ## 注意事項
 
 - RGBカラーモード専用です。
