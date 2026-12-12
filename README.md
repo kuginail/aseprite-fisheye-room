@@ -62,3 +62,5 @@ The Unlicense
 Feel free to use, modify, and redistribute the code.
 
 <img width="1507" height="1017" alt="Preview" src="https://github.com/user-attachments/assets/70c11d44-8be8-47e3-b1be-4df3c35d1ec6" />
+
+<img width="1576" height="1078" alt="image" src="https://github.com/user-attachments/assets/ea0eb992-4f29-4ee4-9add-f5f0e17e02f8" />
